@@ -1,0 +1,1 @@
+Organizamos como trabajaremos en el sprint 1, se dividió la tarea a cada uno de los integrantes
